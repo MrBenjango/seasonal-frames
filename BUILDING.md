@@ -1,5 +1,14 @@
 # Building and distributing Seasonal Frames
 
+## Current public release
+
+The public release supplies source and the licensed example, without Windows
+application binaries. Install the dependencies from their upstream distributors
+to run from source. The developer packager below produces a local development
+bundle; its output is not automatically approved for public redistribution.
+Collected upstream sources, notices and the replacement encoder build scripts
+are described in [the licensing audit](docs/licensing-audit.md).
+
 ## Development build
 
 Use 64-bit Python 3.12 and the pinned requirements in README.md. The commands below run after dependency installation:
@@ -25,6 +34,14 @@ The installed wheels include copyleft native components, notably Qt/PySide6/Shib
 Before public redistribution, collect and verify the exact corresponding dependency sources, relevant patches, build/configuration scripts and required notices, including statically linked FFmpeg components. Supply them alongside the binary or through a licence-compliant source arrangement with clear, maintained download directions. Record hashes and versions. Do not promise to supply sources that have not actually been obtained.
 
 Current status: application source and original-code licensing are prepared; exact third-party binary source coverage is not yet verified. The generated Windows bundle is a development/private test artifact until this gate is cleared. See THIRD_PARTY_NOTICES.md and RELEASE_CHECKLIST.md. Do not mark the public release complete merely because the app runs.
+
+The pinned replacement FFmpeg build in `tools/ffmpeg` compiled successfully,
+but an organisational Windows Defender rule blocked execution on the build
+laptop. Its normal and file-size-limited Windows export tests remain pending.
+Do not weaken security settings or use a different execution route to bypass
+that restriction; complete validation on a permitted machine or after an
+authorised IT review. Existing private binaries are not substitutes for the
+pending sourced/notice-complete package.
 
 ## Example preparation
 

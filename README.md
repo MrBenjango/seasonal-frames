@@ -6,11 +6,11 @@ Concept and iterative testing: **Benji (@MrBenjango)**. Example photography: **W
 
 ## Start here
 
-- **Windows app:** open [Releases](https://github.com/MrBenjango/seasonal-frames/releases), download the latest Windows ZIP, extract the **whole** ZIP and double-click **Seasonal Frames.exe**. Keep its accompanying folders together. Python is included; there is no installer.
+- **Run the app:** this is currently a **source-and-example release**. Install 64-bit Python 3.12 and follow [Run from source](#run-from-source) below. A ready-to-run Windows ZIP is not currently offered publicly; its dependency packaging and Windows validation remain in progress.
 - **Editable example:** download the Sheffield Park example ZIP from the same release. In the app, choose **Open project**, select the ZIP and choose an unpack location. Or extract it yourself and open **Seasonal Frames.seasons** inside. Keep **Photos** beside it.
 - **Reference video:** the example includes **Preview.mp4**, also supplied separately with the release. The saved example includes manual corrections; it is not a promise of automatic alignment alone.
 
-These describe the intended release layout. The first public Windows release remains subject to the dependency-source checks in [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md). Older private downloads are not a cleared public release.
+The source, example photos, saved project and reference video are available in [Releases](https://github.com/MrBenjango/seasonal-frames/releases/latest). The example is usable from the source-running app. The optional **Seasonal.Frames.Licensing.Materials.zip** contains collected upstream sources, build recipes and notices for the Windows packaging work; it is not an application installer or a statement that a binary has passed validation. See the [licensing audit](docs/licensing-audit.md).
 
 Windows 10/11, 64-bit, is the supported build target. Source execution and packaging have been tested on Windows with Python 3.12. Other operating systems have not been validated. Photo processing and video export run entirely on your computer, without an AI service, login or internet connection. Installing dependencies and building a package can require internet access.
 

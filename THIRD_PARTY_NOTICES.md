@@ -24,3 +24,13 @@ The packaged `_libraries` retains the installed distributions' licence files, in
 **Outstanding before public Windows distribution:** verify and provide complete corresponding sources and build materials for the exact copyleft binaries, including their linked dependencies, and resolve any missing upstream notices. The source references above are an investigation map, not a claim that this obligation is already fulfilled. Public source-only distribution does not bundle those native binaries; recipients install their dependencies from their respective distributors.
 
 Primary guidance: https://ffmpeg.org/legal.html ; https://www.qt.io/development/open-source-lgpl-obligations ; https://www.gnu.org/licenses/gpl-3.0.html .
+
+## Follow-up audit
+
+Matching Qt/PySide and HEIF source archives, distributor build recipes and
+notices have now been collected. A minimal replacement FFmpeg was built from
+pinned sources, but Windows Defender policy blocked its execution on the build
+laptop. It has not replaced the existing private download. See
+[the detailed audit](docs/licensing-audit.md) for hashes, completed work and the
+remaining Windows validation and package-assembly steps. The public binary
+release gate remains open.

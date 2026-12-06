@@ -1,5 +1,10 @@
 # Public release checklist
 
+Publication scope: **source and example only**. There is no public Windows
+download until the separate binary gate below is complete. See
+[the licensing audit](docs/licensing-audit.md) for the collected archives,
+replacement build and current organisational Windows test restriction.
+
 ## Prepared locally
 
 - [x] Code licence: GPL-3.0-only; original legal text included.
@@ -29,7 +34,7 @@ Until these are complete, publish neither the new Windows binary nor the old pri
 
 ## GitHub publication
 
-- [ ] Put actual source and documentation on the default branch and tag the matching revision; the old README-only repository is insufficient.
+- [x] Put actual source and documentation on the default branch; the repository is no longer README-only. Tag the final source-release documentation revision during publication.
 - [ ] Upload the licensed source archive, public example ZIP, matching standalone `.seasons` and reference MP4 to a release; put large photos in release assets, not ordinary Git history.
 - [ ] Audit all existing private release assets before changing visibility. Making the repository public would expose older assets too; replacing only the newest ZIP is insufficient.
 - [ ] Get final confirmation for the concrete public contents and repository visibility change.

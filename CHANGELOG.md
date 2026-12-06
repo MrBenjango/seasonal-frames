@@ -1,5 +1,17 @@
 # Changelog
 
+## Source-and-example publication
+
+- Public downloads contain application source and the portable Sheffield Park
+  example, project and reference video; the example is credited to Wren Martin.
+- Windows application downloads are withheld while dependency packaging and
+  permitted Windows validation are completed.
+- Collected matching Qt/PySide and HEIF sources, upstream build recipes, the
+  x265 distributor patch and intact notices. Built a small pinned FFmpeg/x264
+  replacement and retained its source/build records. Execution was blocked by
+  the build laptop's organisational Defender rule; it is not a tested release.
+- Added the licensing audit, source manifest and notice collection/build tools.
+
 ## Prepared for first public source release
 
 - GPLv3 for original code with accurate AI-assisted implementation attribution.
