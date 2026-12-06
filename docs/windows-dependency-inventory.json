@@ -1,0 +1,1544 @@
+{
+  "status": "Binary source coverage not verified",
+  "distributions": [
+    {
+      "name": "imageio-ffmpeg",
+      "version": "0.8.1",
+      "licence_files": [
+        "imageio_ffmpeg-0.8.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.4",
+      "licence_files": [
+        "numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+        "numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+        "numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+        "numpy-2.5.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+        "numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+        "numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+        "numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+        "numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+        "numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+        "numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+        "numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+        "numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+        "numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+        "numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+        "numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+        "numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+        "numpy/ma/LICENSE",
+        "numpy/random/LICENSE.md"
+      ]
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": "5.0.0.93",
+      "licence_files": [
+        "cv2/LICENSE-3RD-PARTY.txt",
+        "cv2/LICENSE.txt",
+        "opencv_python_headless-5.0.0.93.dist-info/LICENSE-3RD-PARTY.txt",
+        "opencv_python_headless-5.0.0.93.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "licence_files": [
+        "pillow-13.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pillow_heif",
+      "version": "1.8.1",
+      "licence_files": [
+        "pillow_heif-1.8.1.dist-info/licenses/LICENSE.txt",
+        "pillow_heif-1.8.1.dist-info/licenses/LICENSES_bundled.txt"
+      ]
+    },
+    {
+      "name": "PySide6_Essentials",
+      "version": "6.12.0",
+      "licence_files": [
+        "pyside6_essentials-6.12.0.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+      ]
+    },
+    {
+      "name": "shiboken6",
+      "version": "6.12.0",
+      "licence_files": [
+        "shiboken6-6.12.0.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+      ]
+    }
+  ],
+  "native_files": [
+    {
+      "path": "_pillow_heif.cp312-win_amd64.pyd",
+      "bytes": 59904,
+      "sha256": "f7847ec74ebdf131b69c1f57c83928f1e3921c96f26c7d67c8f2ed0767c92613"
+    },
+    {
+      "path": "cv2/cv2.pyd",
+      "bytes": 85848064,
+      "sha256": "eefedf6ee006a84bbc7d3df5ec66046429b8c95dbfd5f8f8f98c5772b91d6d48"
+    },
+    {
+      "path": "cv2/opencv_videoio_ffmpeg500_64.dll",
+      "bytes": 30876160,
+      "sha256": "7aabff029d1fa47cf56ede4dbbe05dc62da3208f07cd16471d4c966a33f9aa31"
+    },
+    {
+      "path": "imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe",
+      "bytes": 105423872,
+      "sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec"
+    },
+    {
+      "path": "libde265-0-da04b6b2448c39c0b7f218769dedb2f1.dll",
+      "bytes": 960000,
+      "sha256": "41b02f2431e2fa6b268957eb9872b84feafce8f279611772cb4809e09f7a2645"
+    },
+    {
+      "path": "libgcc_s_seh-1-60817ff87b1fa8e35c12cd1a333734a3.dll",
+      "bytes": 147968,
+      "sha256": "cf4e3bf58021159dc25a76b6cbee77e6403e756688937476a575203d1715cc5c"
+    },
+    {
+      "path": "libheif-18c57b017b404cb1ef96dee8a6eef027.dll",
+      "bytes": 2176000,
+      "sha256": "180d93f1f5f8954ebca2d5d67ca06efa0dd0d3629e4bbfe0f9f18e985db0e176"
+    },
+    {
+      "path": "libstdc++-6-e4d43a335d57132a6ec3004cece76b4f.dll",
+      "bytes": 2652672,
+      "sha256": "815e046ec8ccf046c637abe6c718d3e0f608540bb4792207248296791edebfe9"
+    },
+    {
+      "path": "libwinpthread-1-71c5c74678606753e0a2f79ceb8c68f9.dll",
+      "bytes": 62976,
+      "sha256": "71c5c74678606753e0a2f79ceb8c68f928e6bb679163b0341c9e2d568a9c9360"
+    },
+    {
+      "path": "libx265-217-276e7d75772a32bd086b54d54e01fd11.dll",
+      "bytes": 22658560,
+      "sha256": "44df67a67937277dc37c1fab3424c756ce3afd29ed55191f81234242048b2e59"
+    },
+    {
+      "path": "numpy/_core/_multiarray_tests.cp312-win_amd64.pyd",
+      "bytes": 65536,
+      "sha256": "f09f60242eaed510e1af6384284f53ff56ae42770a62e630bd415bc2b6854d66"
+    },
+    {
+      "path": "numpy/_core/_multiarray_umath.cp312-win_amd64.pyd",
+      "bytes": 3855872,
+      "sha256": "9c10617e66e992b5ac6d9f78fe7cedd0011618e1c2f89d09a185bb63073e2c90"
+    },
+    {
+      "path": "numpy/_core/_operand_flag_tests.cp312-win_amd64.pyd",
+      "bytes": 12288,
+      "sha256": "1a392918237439dcb48a6562ae7d44d4e12b5c9d4d7333ffb377ba795c94bb47"
+    },
+    {
+      "path": "numpy/_core/_rational_tests.cp312-win_amd64.pyd",
+      "bytes": 43520,
+      "sha256": "78d4ee6d7f8a0c2ff10d4e093e10f4bf5d27ebbdb434b8c1a4a837d7c6b47081"
+    },
+    {
+      "path": "numpy/_core/_simd.cp312-win_amd64.pyd",
+      "bytes": 831488,
+      "sha256": "cf6064fb2c44cc27983359b0c7e19e53e16e585357fc33783a6a93ea50e35022"
+    },
+    {
+      "path": "numpy/_core/_struct_ufunc_tests.cp312-win_amd64.pyd",
+      "bytes": 14336,
+      "sha256": "d82ae25c7b7e370b47bf71f768452528b22aac055074786a7a81465028a26a1d"
+    },
+    {
+      "path": "numpy/_core/_umath_tests.cp312-win_amd64.pyd",
+      "bytes": 34304,
+      "sha256": "0c955075230dde0907ee573e470cedc97f771fb10fda2c528d1b9cafadbb06f5"
+    },
+    {
+      "path": "numpy/fft/_pocketfft_umath.cp312-win_amd64.pyd",
+      "bytes": 276480,
+      "sha256": "4f008612d6b9e2ab3820ee17a1c758c499e45e80a36764c9dfb7bf304b066f03"
+    },
+    {
+      "path": "numpy/linalg/_umath_linalg.cp312-win_amd64.pyd",
+      "bytes": 112640,
+      "sha256": "03bc9de2d6d8e2d9ea3ec781f3c16bcbc9960095cc02ca588f4229cd1560c661"
+    },
+    {
+      "path": "numpy/linalg/lapack_lite.cp312-win_amd64.pyd",
+      "bytes": 18944,
+      "sha256": "7558dc0d0a5ef5f584d40f0caf3914c1e6ed8f09632000d1be1b8e240c9a1d67"
+    },
+    {
+      "path": "numpy/random/_bounded_integers.cp312-win_amd64.pyd",
+      "bytes": 208896,
+      "sha256": "927c1673ba698a85e6253b4d8d2223eb019b021792c54604489767c694d2ab93"
+    },
+    {
+      "path": "numpy/random/_common.cp312-win_amd64.pyd",
+      "bytes": 174080,
+      "sha256": "712a7bb4b2d3e56548cdf255eb4e6c1ca0737d7d81d76f09bdccebb0703ae572"
+    },
+    {
+      "path": "numpy/random/_generator.cp312-win_amd64.pyd",
+      "bytes": 624640,
+      "sha256": "0fa509dcf5ae21910cb2b3c74271977d0fac7fab15ffd5f32017e08b97e71de6"
+    },
+    {
+      "path": "numpy/random/_mt19937.cp312-win_amd64.pyd",
+      "bytes": 92672,
+      "sha256": "e6938df4dd3a193b7d9171d3e192702be3a70de2ebe866cf6fcd92f9e368349d"
+    },
+    {
+      "path": "numpy/random/_pcg64.cp312-win_amd64.pyd",
+      "bytes": 105984,
+      "sha256": "8eb5569b221d40884093def83d897376bddd99c9279f182b9db3145b9b897d34"
+    },
+    {
+      "path": "numpy/random/_philox.cp312-win_amd64.pyd",
+      "bytes": 89088,
+      "sha256": "cc0c03e2c1443e8981300ddb9cc5ceb504e7f8494323d4ec0a1ad95ae16fbf75"
+    },
+    {
+      "path": "numpy/random/_sfc64.cp312-win_amd64.pyd",
+      "bytes": 64000,
+      "sha256": "20c551734cd2b2be2425c8773b795f1e92de8826ebbe6c1103cd0fa6b5c94408"
+    },
+    {
+      "path": "numpy/random/bit_generator.cp312-win_amd64.pyd",
+      "bytes": 173056,
+      "sha256": "c7f637df1fa0db9fe4bba6c05dac680d89aed245401423f1ffd16d93366a35a7"
+    },
+    {
+      "path": "numpy/random/mtrand.cp312-win_amd64.pyd",
+      "bytes": 522752,
+      "sha256": "e8bdaf22830ceaabc596854a816d39d96d1d60e96c2e12a9a17950b624d480a1"
+    },
+    {
+      "path": "numpy.libs/libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+      "bytes": 20589056,
+      "sha256": "ed4f167a5330424524f45258e7ca2c8d7f03c0cba1f30ee4985553ac1f88ecf8"
+    },
+    {
+      "path": "numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "bytes": 575056,
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+    },
+    {
+      "path": "PIL/_avif.cp312-win_amd64.pyd",
+      "bytes": 7893504,
+      "sha256": "3c31d65c8b3b4c91ac2838d5c843a6b2479d775b6904fe654d60b56d41772411"
+    },
+    {
+      "path": "PIL/_imaging.cp312-win_amd64.pyd",
+      "bytes": 2662400,
+      "sha256": "7140f56d38dd6cd51512f8122386bcb914c5df2a82eb5f719c973527d9213cee"
+    },
+    {
+      "path": "PIL/_imagingcms.cp312-win_amd64.pyd",
+      "bytes": 275456,
+      "sha256": "2640857cace64d69735bdcaa3987e9ad70f85168abc1a8662079c77ac44b5301"
+    },
+    {
+      "path": "PIL/_imagingft.cp312-win_amd64.pyd",
+      "bytes": 2250752,
+      "sha256": "985228f6086171978abb5d04f2f625c489fdc9d7f0a92f2077a621ff184a599e"
+    },
+    {
+      "path": "PIL/_imagingmath.cp312-win_amd64.pyd",
+      "bytes": 21504,
+      "sha256": "01c6f9de6f0d6ed46d1df1d4a9cdf47e399306870453f26a5326368f7db0b3ad"
+    },
+    {
+      "path": "PIL/_imagingmorph.cp312-win_amd64.pyd",
+      "bytes": 12288,
+      "sha256": "e74547cf128ee13d81d7c4ef6d5be079f230062b5a8e9ec648afdc9ce228af39"
+    },
+    {
+      "path": "PIL/_imagingtk.cp312-win_amd64.pyd",
+      "bytes": 14336,
+      "sha256": "e1c87f73e96d2269395624d03b3808300f4b0f795f5fad1ecc3d1492e5dcc7c2"
+    },
+    {
+      "path": "PIL/_webp.cp312-win_amd64.pyd",
+      "bytes": 415744,
+      "sha256": "bb9c64d38a6e4857bd3358e14dbe6cf3a4593b1efcd1185fdba1ef8931550896"
+    },
+    {
+      "path": "PySide6/assistant.exe",
+      "bytes": 2359608,
+      "sha256": "fb2e8b4028367f69da7b3b5a64bb62b15a2ba84125397c724e159f35e6dfafd2"
+    },
+    {
+      "path": "PySide6/concrt140.dll",
+      "bytes": 315704,
+      "sha256": "2e401d56f18221e2374aef2ffc31c2afc3f9a2b6ff0c5f48f361a567ffb88cca"
+    },
+    {
+      "path": "PySide6/designer.exe",
+      "bytes": 667448,
+      "sha256": "35acdfb0747c0f8d55f3100b95fc85db5d4b0bbecc6a5af2a38d8800c0bdf792"
+    },
+    {
+      "path": "PySide6/linguist.exe",
+      "bytes": 1304376,
+      "sha256": "1aac8315b0ea77fd030c03c9516cb462c8bbcf02828d8fd430d92a61570505eb"
+    },
+    {
+      "path": "PySide6/lrelease.exe",
+      "bytes": 693560,
+      "sha256": "b749855ac6bf5b6ab3fbb92860c7d4f65937103548afe3e0e7c9f99704e5805c"
+    },
+    {
+      "path": "PySide6/lupdate.exe",
+      "bytes": 974648,
+      "sha256": "10f274d409402e2b30379a83e46bc100be70e33132bccde788b8d07211e37264"
+    },
+    {
+      "path": "PySide6/msvcp140.dll",
+      "bytes": 549176,
+      "sha256": "f6f1d55bfd64027820ddce48f9cd8cf46d53bfa34047e6acf4ef348d492a05cb"
+    },
+    {
+      "path": "PySide6/msvcp140_1.dll",
+      "bytes": 27448,
+      "sha256": "2be87527c41e1ba8aff48e326e0adcd4743516e0bbcc9304986c726e27de6aca"
+    },
+    {
+      "path": "PySide6/msvcp140_2.dll",
+      "bytes": 271672,
+      "sha256": "6a72ed8a87eae1671640bd1ca98eccb989f1772ae46ab84594e385bf6d4ac4fb"
+    },
+    {
+      "path": "PySide6/msvcp140_codecvt_ids.dll",
+      "bytes": 23352,
+      "sha256": "5bf7277ca4f6da70667c8d922aeba632e64be2551dadb87fd798a0a47ca08718"
+    },
+    {
+      "path": "PySide6/opengl32sw.dll",
+      "bytes": 20639544,
+      "sha256": "18aedc7a4b610f53bcc7b7a5c5ed9293c7e86f030e3273ad54ed3bb1ebd36702"
+    },
+    {
+      "path": "PySide6/plugins/designer/PySidePlugin.dll",
+      "bytes": 56632,
+      "sha256": "46c2994a4ec4a8876cfd8b1fe85753960a2d4c6305e5dab0a2eb9ef62c514c77"
+    },
+    {
+      "path": "PySide6/plugins/designer/qaxwidget.dll",
+      "bytes": 436024,
+      "sha256": "b6c013de6ed0da5cd61dd2084d7fcefd2930de34464cc4fcf6f791bdf796b730"
+    },
+    {
+      "path": "PySide6/plugins/designer/qquickwidget.dll",
+      "bytes": 44344,
+      "sha256": "3a4edded84d0de6309db40d67577b8828ac7e2fc8806aead9f6750ce74cc1c0a"
+    },
+    {
+      "path": "PySide6/plugins/designer/qwebengineview.dll",
+      "bytes": 48440,
+      "sha256": "38c08ec5f9116c02e41e27260305031a8578e4f59ee116262a60b9ee237ac03c"
+    },
+    {
+      "path": "PySide6/plugins/generic/qtuiotouchplugin.dll",
+      "bytes": 102712,
+      "sha256": "8565656807db29cfb6170e6803181f24e0bed3aa1b14684d29694e375cc5ee96"
+    },
+    {
+      "path": "PySide6/plugins/iconengines/qsvgicon.dll",
+      "bytes": 72504,
+      "sha256": "f9e21af351bd5d5629bc00e8e3796b552eca92d1a9645438c865b9c53af1714f"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qgif.dll",
+      "bytes": 48440,
+      "sha256": "77782de4aa4f7b75a7cc4d3f24aee49da935c312ea13d25f4cda3a98d180145c"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qicns.dll",
+      "bytes": 56632,
+      "sha256": "93e2e588cd1036af3c6300b539d648b3825625788e59a3f0f1863d9901c9759f"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qico.dll",
+      "bytes": 47416,
+      "sha256": "a0e4d0d0319e075f6cc5f774084bf390f7af83600f38685c6bc9c407681cc22c"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qjpeg.dll",
+      "bytes": 592696,
+      "sha256": "dd42bdcd229744a9515db82ba9a802c74b6589cc508c3e85fb30f06ba24b9da6"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qpdf.dll",
+      "bytes": 42296,
+      "sha256": "0625e11f7ed136d4556cdc248527f26ac23eca93fa77764e9b64535557613efc"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qsvg.dll",
+      "bytes": 40248,
+      "sha256": "b63f97ed0ae60aa5bc332c37e429c1f31154e1eee358352b2c49598c5269843b"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qtga.dll",
+      "bytes": 39224,
+      "sha256": "ce95aa019d940533341b4f08a10ddd3b0393162678c47904251da77aeadfd34e"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qtiff.dll",
+      "bytes": 991032,
+      "sha256": "ce696a2dd2e57b8852f7d01834725f54a4d0be66c3d2c491df60fd907fece907"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qwbmp.dll",
+      "bytes": 36664,
+      "sha256": "e118243bd3528aa5fe6378a8839abe0efc200e891af06ee369b97b2ff239b89c"
+    },
+    {
+      "path": "PySide6/plugins/imageformats/qwebp.dll",
+      "bytes": 566072,
+      "sha256": "02ae5555b688f78aade5cedcd66c646b73d519460c008c23e75ad408bd152668"
+    },
+    {
+      "path": "PySide6/plugins/networkinformation/qnetworklistmanager.dll",
+      "bytes": 79160,
+      "sha256": "2bd047476183c76004221fb44adb7ada9b4b6ce5c2929d63ff67a5305b430f1a"
+    },
+    {
+      "path": "PySide6/plugins/platforminputcontexts/qtvirtualkeyboardplugin.dll",
+      "bytes": 36664,
+      "sha256": "bbf479e6380061699e734a32f4fe0b6fc8bc2de007ae53b0206e6e36abf1e3e2"
+    },
+    {
+      "path": "PySide6/plugins/platforms/qdirect2d.dll",
+      "bytes": 1082168,
+      "sha256": "18213464be5a5a1d39af6a2c876ce21a6bb6a634c814651d09f0ef7e4719edc2"
+    },
+    {
+      "path": "PySide6/plugins/platforms/qminimal.dll",
+      "bytes": 62264,
+      "sha256": "c9025bc5f4653c5aadac87f06ab391763e82adf792f6759c6027a78a5efcaf5c"
+    },
+    {
+      "path": "PySide6/plugins/platforms/qoffscreen.dll",
+      "bytes": 111928,
+      "sha256": "d24ef380ab0882d39f21539dcf57ab4213875a6fc658a53012f2d2fd275c6f69"
+    },
+    {
+      "path": "PySide6/plugins/platforms/qwindows.dll",
+      "bytes": 1001784,
+      "sha256": "ddd5cf6a96f058cfafcbc901ddeb5df010d755f0716beacfb557f8b27b733afe"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_debugger.dll",
+      "bytes": 216888,
+      "sha256": "3e869b65f518b810fda744c0b238075835c3d27f59358c55531d77c6d6b344e8"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_inspector.dll",
+      "bytes": 101688,
+      "sha256": "4e00478ef8563e7ad14b58a944ad8076f9b5b748ef40180d023c49a5bdbe3c3f"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_local.dll",
+      "bytes": 39736,
+      "sha256": "e98f4e4773cf8068b860c0354367d15a560a9523e5e75e6589f720316094ea58"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_messages.dll",
+      "bytes": 36152,
+      "sha256": "c20f87325ee8e6cb9f6172973a4147ec813885db893ebb6f52227559021aff6e"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_native.dll",
+      "bytes": 49464,
+      "sha256": "4a9a92e2ed6f9669d22c07f940b6befaab07c4fbb913b36c81d4a29974079104"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_nativedebugger.dll",
+      "bytes": 71480,
+      "sha256": "5ebb1b414979c9f5bf2b78054f2ce4233692ec9e6137fb7645703660252120e8"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_preview.dll",
+      "bytes": 417592,
+      "sha256": "6d9eec4a791b4663f1c8042fe1b8f2c4364261988e311412750ada290b21c722"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_profiler.dll",
+      "bytes": 120120,
+      "sha256": "e3772d71561a88bf8373aa14ec5b5cae6cc193db68c7ec1ca6f55d802f03e2dc"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_quick3dprofiler.dll",
+      "bytes": 44344,
+      "sha256": "b0b70e67eb10d908ba61b967b3d4c06055aabbe42f04b5a916bf0cea9dbb027b"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_quickeventreplay.dll",
+      "bytes": 44856,
+      "sha256": "266966732beb1f3bf3609a16933f2c7f6a9c25a77bd5b18ac568a183aa8caad4"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_quickprofiler.dll",
+      "bytes": 44344,
+      "sha256": "00301bfeab6ab0d4b03452a91e5c016ba74a31befd8eaa1a2308d9871d56f301"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_server.dll",
+      "bytes": 100152,
+      "sha256": "2e674119b592d1f8a952e78cb890ff718ec4b6f2fa14b5ac5543171a1188fda0"
+    },
+    {
+      "path": "PySide6/plugins/qmltooling/qmldbg_tcp.dll",
+      "bytes": 36664,
+      "sha256": "38835acb174be35a612cb28ea2f447badfa0d198f53b1c9e7194d49c25e1868c"
+    },
+    {
+      "path": "PySide6/plugins/sqldrivers/qsqlibase.dll",
+      "bytes": 140600,
+      "sha256": "9b9ceda77294e7a0c5d90e4d139aacfce7ef3210b13f8249967e067f1dcd6403"
+    },
+    {
+      "path": "PySide6/plugins/sqldrivers/qsqlite.dll",
+      "bytes": 1987896,
+      "sha256": "e1bfbc38826f826fcce7b62d5f371f5f8ef00e7714f8ab14171d4dfcec2d1fbc"
+    },
+    {
+      "path": "PySide6/plugins/sqldrivers/qsqlmimer.dll",
+      "bytes": 89912,
+      "sha256": "706dda527205e8ad1636691b2738ccf2487e7b049a64d9cf67a79752f8d58a08"
+    },
+    {
+      "path": "PySide6/plugins/sqldrivers/qsqloci.dll",
+      "bytes": 130360,
+      "sha256": "698299018a1ab201b433f9a9caf7a45c2961ea8fe6af79b2843e3fa28182e943"
+    },
+    {
+      "path": "PySide6/plugins/sqldrivers/qsqlodbc.dll",
+      "bytes": 132920,
+      "sha256": "194f85b3dff323e47329017d53be325b29260f2c2d6e00e041051ccf0dca8db3"
+    },
+    {
+      "path": "PySide6/plugins/sqldrivers/qsqlpsql.dll",
+      "bytes": 108856,
+      "sha256": "d3fb2019088d6bd110b435be6c149869560fb3e602225785af6536d158d2896c"
+    },
+    {
+      "path": "PySide6/plugins/styles/qmodernwindowsstyle.dll",
+      "bytes": 241464,
+      "sha256": "74d4c47b56a942afb3723bb105900501bb8f91a46a8b592fa722cc4fdb2ce9bf"
+    },
+    {
+      "path": "PySide6/plugins/tls/qcertonlybackend.dll",
+      "bytes": 105784,
+      "sha256": "87574d467b6f9640a15e37bf4183179c6a7cefc4dc84346b8f4cffb989cf1e12"
+    },
+    {
+      "path": "PySide6/plugins/tls/qopensslbackend.dll",
+      "bytes": 317752,
+      "sha256": "94b3492bc4087da2818e2749a5a03f7d810611b2e3648bd8d580ad087363046f"
+    },
+    {
+      "path": "PySide6/plugins/tls/qschannelbackend.dll",
+      "bytes": 249144,
+      "sha256": "2915a86a2531e65fd4905f0cc1c8dc353772a4f52aeda5100725dd9249db54d1"
+    },
+    {
+      "path": "PySide6/plugins/vectorimageformats/qlottievectorimage.dll",
+      "bytes": 35128,
+      "sha256": "d0b360d746e0d75f007c29b62939124e2eeb67abb1b43731f313fe881fa63199"
+    },
+    {
+      "path": "PySide6/pyside6.abi3.dll",
+      "bytes": 262968,
+      "sha256": "d5b87ccb0a7c305854bd120242b0a75002d0b50a35532d0f6171e4ed0f3cc82a"
+    },
+    {
+      "path": "PySide6/pyside6qml.abi3.dll",
+      "bytes": 105272,
+      "sha256": "7cf8785c10c322c063fccf49a9e57026d86a86172b10e3f1d39ea32ab79c41a5"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/animation/labsanimationplugin.dll",
+      "bytes": 31032,
+      "sha256": "ef4c8c4879b90d8b263afced6e0367f3e749f6c68712c2c32895bddc05a23878"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/folderlistmodel/qmlfolderlistmodelplugin.dll",
+      "bytes": 31032,
+      "sha256": "59caea1196b74175718de44a0ba4b3491748987079fc34275357f89f983a677e"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/platform/labsplatformplugin.dll",
+      "bytes": 31032,
+      "sha256": "f71a3fa34d38de02d338755f79487037b890614924318e605e8a0ea092938b36"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/qmlmodels/labsmodelsplugin.dll",
+      "bytes": 31032,
+      "sha256": "ad99abfb4cf03d4cd1f1d5a89a2722fc0834c1e7e97aef09cb15e1507159b837"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/settings/qmlsettingsplugin.dll",
+      "bytes": 31032,
+      "sha256": "3d37d023cbee568c836ea4d27a6ab938f29f732b6edd730a4188045766c2fa6a"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/sharedimage/sharedimageplugin.dll",
+      "bytes": 33592,
+      "sha256": "a546c7f163c68b6eccbf1ade16ee472039be4ca037587c4584b95b17478a1f43"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/StyleKit/impl/labsstylekitimplplugin.dll",
+      "bytes": 31032,
+      "sha256": "3e1b7603dff80209802e4bbdacc7286a6283f2105d8776b9d3853cb205d66cff"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/StyleKit/labsstylekitplugin.dll",
+      "bytes": 31032,
+      "sha256": "667ea2ccb63f185382ee37bf504708f05863fb8b5cbb41033a4d6ed1f911b1a8"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/synchronizer/labssynchronizerplugin.dll",
+      "bytes": 31032,
+      "sha256": "438cb7b02dcf6888b9272ed27857b7e34a12ba29563c6e0d7898b2cfe0493547"
+    },
+    {
+      "path": "PySide6/qml/Qt/labs/wavefrontmesh/qmlwavefrontmeshplugin.dll",
+      "bytes": 31032,
+      "sha256": "b52a533689612d8912744bba32098fb171d80287f50c5139e6cbf945911fe5eb"
+    },
+    {
+      "path": "PySide6/qml/QtCore/qtqmlcoreplugin.dll",
+      "bytes": 31032,
+      "sha256": "71c8fcb5e4dfd3490a2a6dea58e04efcc0bf2841ae65884e030b8e68d068a79c"
+    },
+    {
+      "path": "PySide6/qml/QtNetwork/qmlnetworkplugin.dll",
+      "bytes": 31032,
+      "sha256": "10c3e0417cd3e0bbf9f3b2b8210dd6231860b1305374d9df061ac68c1d0eb41c"
+    },
+    {
+      "path": "PySide6/qml/QtQml/DesignSupport/qmldesignsupportplugin.dll",
+      "bytes": 31032,
+      "sha256": "6601081c0340cd0666bf67edfc614c8f094de525339316e78ba661e6cfa692bb"
+    },
+    {
+      "path": "PySide6/qml/QtQml/Models/modelsplugin.dll",
+      "bytes": 31032,
+      "sha256": "6db56ac6a1198cd8edf6a885cd59af33ad702dba3e3287935315f360898d9d8e"
+    },
+    {
+      "path": "PySide6/qml/QtQml/qmlplugin.dll",
+      "bytes": 31032,
+      "sha256": "e75201e808a443d0adef570ca9f0ccfc1d2e036a85b0edbf8c81423f3281cc79"
+    },
+    {
+      "path": "PySide6/qml/QtQml/StateMachine/qtqmlstatemachineplugin.dll",
+      "bytes": 31032,
+      "sha256": "da104e8ec13d49a8f471463304e0b7cf3689c5ff21d11391131be5ef76f03260"
+    },
+    {
+      "path": "PySide6/qml/QtQml/WorkerScript/workerscriptplugin.dll",
+      "bytes": 31032,
+      "sha256": "2dd272ce4d778241dcaed3fea2df29b430b0c2f58c0518ec0c95c93f6190d6c5"
+    },
+    {
+      "path": "PySide6/qml/QtQml/XmlListModel/qmlxmllistmodelplugin.dll",
+      "bytes": 31032,
+      "sha256": "8a342048c656c72d79f48834253d985c4b6ba5b36ae8e4d66988528b21183240"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Basic/impl/qtquickcontrols2basicstyleimplplugin.dll",
+      "bytes": 31032,
+      "sha256": "bcc766f0af8b38de424dd6844882ff0f030d5635b530eb02ae5a4195da80c961"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Basic/qtquickcontrols2basicstyleplugin.dll",
+      "bytes": 31544,
+      "sha256": "7e7d44395bcb308fdfa38cb1d3eacb8b25e80e44406d7df460c562b415ebcc1e"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/FluentWinUI3/impl/qtquickcontrols2fluentwinui3styleimplplugin.dll",
+      "bytes": 31032,
+      "sha256": "f1cff043438c23ef7e28593f167ac6a12c8bde26f1340c5014ede62d15bb688a"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/FluentWinUI3/qtquickcontrols2fluentwinui3styleplugin.dll",
+      "bytes": 33080,
+      "sha256": "84292a688ab968686d878fd9208df26c13b046f6722cad50a4d8b0be275124c4"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Fusion/impl/qtquickcontrols2fusionstyleimplplugin.dll",
+      "bytes": 31032,
+      "sha256": "6ff150fbf42cff45f92fb94882ad887f4a05716a50d0b785bbac1350347c39ba"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Fusion/qtquickcontrols2fusionstyleplugin.dll",
+      "bytes": 31544,
+      "sha256": "c1b9fffd2c484e56d5932e22c9f236dd93fe489cfb415f5be457034f2e941f53"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Imagine/impl/qtquickcontrols2imaginestyleimplplugin.dll",
+      "bytes": 31032,
+      "sha256": "5804e51a739256b97049249a1381954ffd02442cb810acd6deb25a9b34c3e24b"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Imagine/qtquickcontrols2imaginestyleplugin.dll",
+      "bytes": 31544,
+      "sha256": "6ea3c81b4a7432db02d41868452330599b1dc6c6e3a03f7e102df2863c537934"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/impl/qtquickcontrols2implplugin.dll",
+      "bytes": 31032,
+      "sha256": "18ad3a99d8d57c27fca1736804d7a3eba3f69b930fd7d70fb110e32cfbfb0d90"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Material/impl/qtquickcontrols2materialstyleimplplugin.dll",
+      "bytes": 31032,
+      "sha256": "09a282a96c2f2a29451c5f6985409ac9f6209b52ed4d3b0d28b5e71eb03518d9"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Material/qtquickcontrols2materialstyleplugin.dll",
+      "bytes": 31544,
+      "sha256": "a388abd00e4dbc3e267f9c6b9ae91950803d9d34f54a1e035a654ed5d6514d02"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Native/qtquickcontrols2nativestyleplugin.dll",
+      "bytes": 31032,
+      "sha256": "0482c1d0ca2e7c4355220b1830c918d2edb86c188c8d2c129d44846f69b43688"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/qtquickcontrols2plugin.dll",
+      "bytes": 41272,
+      "sha256": "c9e354dfe3c7656aa7d31e615897258ef9f36706ded6a90f7ce81ea7f85d7190"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Universal/impl/qtquickcontrols2universalstyleimplplugin.dll",
+      "bytes": 31032,
+      "sha256": "cb9c58ee0de5a7411d4e3073f790a765de34aea7839764efbb61afd4db6ad658"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Universal/qtquickcontrols2universalstyleplugin.dll",
+      "bytes": 31544,
+      "sha256": "343f8614f1cede188f47bee813204c00f782d0c72dab352a62440a4db84b34bf"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Windows/impl/qtquickcontrols2windowsstyleimplplugin.dll",
+      "bytes": 31032,
+      "sha256": "8e30ea694211d69dd840efb27273ceb31b88be1ed9026e3fc915a739b1440ccf"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Controls/Windows/qtquickcontrols2windowsstyleplugin.dll",
+      "bytes": 31544,
+      "sha256": "fd25ae9c0b2b54c483ae9e0a94c7a1c82c4864898fdfb407546e5763bfef0d97"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Dialogs/qtquickdialogsplugin.dll",
+      "bytes": 31032,
+      "sha256": "0769904ad46081276c2fec37c2a78676c5746e73a4b023c54d29edd6a4d94939"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Dialogs/quickimpl/qtquickdialogs2quickimplplugin.dll",
+      "bytes": 31032,
+      "sha256": "1988e8cb90c894f2228bfcc3dae72483b92a5efd1809680c85e18fe588ec81f9"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Effects/effectsplugin.dll",
+      "bytes": 31032,
+      "sha256": "d9a8638c4bf66d58ddaa66bf355a9000dd216511e156d10507e878e47dc25ec9"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Layouts/qquicklayoutsplugin.dll",
+      "bytes": 31032,
+      "sha256": "d0a0d5bc18ad149e2295743c5f8a387d440018df0ced0a3cddabef20ec9ce995"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/LocalStorage/qmllocalstorageplugin.dll",
+      "bytes": 31032,
+      "sha256": "99e31bcd6b679b88c94724f6c9e8b0ba607edf2be562a421e6b78dafb914aada"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/NativeStyle/qtquicknativestyleplugin.dll",
+      "bytes": 33592,
+      "sha256": "25da74484811257c04609416b2c2ca7240621ca2d9c5e3059badb526fcfc46b8"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Particles/particlesplugin.dll",
+      "bytes": 31032,
+      "sha256": "789d62e9c1735f3301863227ca79631eb3cb704a128316b1c0ed5c95133497f0"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Pdf/pdfquickplugin.dll",
+      "bytes": 31032,
+      "sha256": "f5aeb44938f64a1ddfb03495286483482669995690ac544818cb3d87c6b5a58b"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/qtquick2plugin.dll",
+      "bytes": 31032,
+      "sha256": "76c2647f32f98984defb576f790d3fccbf6bc97f90d3e86935b9d76c23461520"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Scene2D/qtquickscene2dplugin.dll",
+      "bytes": 31032,
+      "sha256": "12cf234d4d1ad662416cfbf6f3773894acf41ed10059dce2e9bf36289d5749fe"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Scene3D/qtquickscene3dplugin.dll",
+      "bytes": 31032,
+      "sha256": "7dd7764ce3ca0364f3fd6f31cc22739e1fe0cb403d5560ddb677a80698fa3757"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Shapes/DesignHelpers/qtquickshapesdesignhelpersplugin.dll",
+      "bytes": 31032,
+      "sha256": "2c345b6b1138aa79f8e8859065e61032b654a7720da7f1561da467df0522e09b"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Shapes/qmlshapesplugin.dll",
+      "bytes": 31032,
+      "sha256": "02a267acca2f4d1232d051db738c87dfef0f8d9c935ac59fafd9a821b79ee023"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Templates/qtquicktemplates2plugin.dll",
+      "bytes": 31544,
+      "sha256": "5c096ec54739ed51a642de2ccaf3ed19d0487c262784e2e9aadc004ae04f097c"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Timeline/BlendTrees/qtquicktimelineblendtreesplugin.dll",
+      "bytes": 31032,
+      "sha256": "c5fb4de419282bbb8f1809d56f4581e4762ee4af033f770162b2d2a4bba8ff76"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Timeline/qtquicktimelineplugin.dll",
+      "bytes": 31032,
+      "sha256": "770238ea72b59171af09377ce2d2745b8bc3a1c4896ed2b9059fb78657508799"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/tooling/quicktoolingplugin.dll",
+      "bytes": 73016,
+      "sha256": "24cedb333feb0f88881e034ef1df01961027450c87d09af81cfeb770774ba3d7"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VectorImage/Helpers/qquickvectorimagehelpersplugin.dll",
+      "bytes": 31032,
+      "sha256": "9ae41d010141b11161643355fa9a8627b08345d834a36e975349bae48edc2ed0"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VectorImage/qquickvectorimageplugin.dll",
+      "bytes": 31032,
+      "sha256": "f92c1a31ff9db9d3f9b7f9bd0b4490a99ab4eaa6dedbcb927306f45f6648076b"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Components/qtvkbcomponentsplugin.dll",
+      "bytes": 812344,
+      "sha256": "22b5d1e4da36d239a41b51736d407fb80276effad47563f679b0e4a91403d5c4"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Core/virtualkeyboardplugin.dll",
+      "bytes": 31032,
+      "sha256": "d329dab3d4bdff92a4fa6a8231f7ec49a1f28a26b16073cc946ff742f9e006ee"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Layouts/qtvkblayoutsplugin.dll",
+      "bytes": 82232,
+      "sha256": "e96589970c1d624e15b59237de96600c79549352cf04ef4c8342792b40eb08ef"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Plugins/Hangul/qtvkbhangulplugin.dll",
+      "bytes": 58680,
+      "sha256": "73d370870054fad368e683372805a2d04de58f8de65d708d3cd5aa4aa07b09f9"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Plugins/OpenWNN/qtvkbopenwnnplugin.dll",
+      "bytes": 1569080,
+      "sha256": "fb448752b6bcc5c584e7fecb8065ba01e25554c4a3eee50812f6c2ab554ec395"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Plugins/Pinyin/qtvkbpinyinplugin.dll",
+      "bytes": 1191736,
+      "sha256": "8bfc0d643c78eed575c82945439d6a0205647f3c4f1a474af69739cefac79180"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Plugins/qtvkbpluginsplugin.dll",
+      "bytes": 32056,
+      "sha256": "a035e1ae770f43704fef921d73d1775505c430eb534489296888824b61865800"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Plugins/TCIme/qtvkbtcimeplugin.dll",
+      "bytes": 311096,
+      "sha256": "88bb0077f92ad95b8321d0fc4cbc149426da06d2480883e6958d532e0e449368"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Plugins/Thai/qtvkbthaiplugin.dll",
+      "bytes": 43832,
+      "sha256": "360e1fa778de6a8c2b579821775c145c1495d92f3c0ebfcb168dfafbf07e23c7"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/qtvkbplugin.dll",
+      "bytes": 31032,
+      "sha256": "45cc6b1d79b051536f6ad12076442d11a69f63e3946b97d601dec312e325abf2"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Settings/qtvkbsettingsplugin.dll",
+      "bytes": 31032,
+      "sha256": "e1b2559fa65e53fb68ebe931b6348988d4e4541eb5ae45dccc2a8ba17e3b196f"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Styles/Builtin/qtvkbbuiltinstylesplugin.dll",
+      "bytes": 370488,
+      "sha256": "c5f7423f0a1d802bec6cac0d3e8fb5d28ca9b1c78afc6d8298cf267ddb5525d2"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/VirtualKeyboard/Styles/qtvkbstylesplugin.dll",
+      "bytes": 152888,
+      "sha256": "e54c9ca37d8e94170b087f58aeee62ea37d4892430be13b419591731f4cba39e"
+    },
+    {
+      "path": "PySide6/qml/QtQuick/Window/quickwindowplugin.dll",
+      "bytes": 31544,
+      "sha256": "46207153bbe9cde731e9dc92c11dc5dd2158402445eb5dccc538253fcbf0986d"
+    },
+    {
+      "path": "PySide6/qml/QtTest/quicktestplugin.dll",
+      "bytes": 31032,
+      "sha256": "c3415e3ecae49bc75150fde0fdbc24f381d7684c2b05ec8435e74e4bd06b3540"
+    },
+    {
+      "path": "PySide6/qmlcachegen.exe",
+      "bytes": 65848,
+      "sha256": "c9e2735a9dae98fe1f05cf99e044a3bc1dee12bf0caedd0b7455ee36487a7958"
+    },
+    {
+      "path": "PySide6/qmlformat.exe",
+      "bytes": 2351416,
+      "sha256": "c213adc5fb82259271fa5f1f52ca4a31aa347f8d7c5aec112d5b2339fc889b08"
+    },
+    {
+      "path": "PySide6/qmlimportscanner.exe",
+      "bytes": 140088,
+      "sha256": "207b163a4c16cd2c6d64e0d239c42ceec8d3ee5c7f0520777b512071237a3f3c"
+    },
+    {
+      "path": "PySide6/qmllint.exe",
+      "bytes": 479032,
+      "sha256": "87f24be8be630650ec88c9a1547baa8b6f8587e0688d99051a78304664edbd0c"
+    },
+    {
+      "path": "PySide6/qmlls.exe",
+      "bytes": 4164408,
+      "sha256": "04d76aaa1bb3f7b6d2fb8d537198273c9d38c80c2798cc4ef9ac80886bf42f05"
+    },
+    {
+      "path": "PySide6/qmltyperegistrar.exe",
+      "bytes": 273208,
+      "sha256": "7b9f451487a5c082d90a901c931efa076663b59900da350ca59813f00d4d8f04"
+    },
+    {
+      "path": "PySide6/Qt6Concurrent.dll",
+      "bytes": 35128,
+      "sha256": "6fd8b15e7b38c796e75edc05cbe45a8d604cc06530856fd3a397980068284b20"
+    },
+    {
+      "path": "PySide6/Qt6Core.dll",
+      "bytes": 10472760,
+      "sha256": "f57ed38afd95d0306cca9d88d997f639f70c7628a4f1f064eae291d579487121"
+    },
+    {
+      "path": "PySide6/Qt6DBus.dll",
+      "bytes": 756536,
+      "sha256": "159ba0446017fbea91ae236f7f269e2531eb78f2e40000387f7d555aeed5a1ff"
+    },
+    {
+      "path": "PySide6/Qt6Designer.dll",
+      "bytes": 5259064,
+      "sha256": "9ef666935f3a811f614c3a21df654a084efad50e11d35d14765ba0d8bf3cd127"
+    },
+    {
+      "path": "PySide6/Qt6DesignerComponents.dll",
+      "bytes": 2444088,
+      "sha256": "0300fef05d5f5dcd528727c0f71cbc96d0d329233a6959b88855b88aef14ace5"
+    },
+    {
+      "path": "PySide6/Qt6Gui.dll",
+      "bytes": 9683256,
+      "sha256": "abd20026e190e8cc69667d1bea042db05cd353cc05e7da74b063c20b7da3f6cd"
+    },
+    {
+      "path": "PySide6/Qt6Help.dll",
+      "bytes": 614200,
+      "sha256": "c8a700352e4e9370dbaf3e0b8e3dbb8675c5430f5a3de02e182c8c94883e0626"
+    },
+    {
+      "path": "PySide6/Qt6LabsAnimation.dll",
+      "bytes": 55096,
+      "sha256": "890c36f3adc21184e00231aaebf3fac70d699b403a8cfc2352581a4d0f766b18"
+    },
+    {
+      "path": "PySide6/Qt6LabsFolderListModel.dll",
+      "bytes": 123704,
+      "sha256": "43705b67f359701d317319dfa1ed8f86f8e618071168fb01c460ae33b4789ac0"
+    },
+    {
+      "path": "PySide6/Qt6LabsPlatform.dll",
+      "bytes": 276792,
+      "sha256": "4436debb44ccdd1b037a00cf0e775230cf9e5b6332dd27f6d13f635672dd8f88"
+    },
+    {
+      "path": "PySide6/Qt6LabsQmlModels.dll",
+      "bytes": 210232,
+      "sha256": "6110e3db656febfc00992018e41c2ffd4d994b7ea3ceed5aa5bf9141f125dc5e"
+    },
+    {
+      "path": "PySide6/Qt6LabsSettings.dll",
+      "bytes": 59704,
+      "sha256": "413e27c02def4251a36a0005cf2f75a6da3b7e44a476d2623d5ab5b9d1855265"
+    },
+    {
+      "path": "PySide6/Qt6LabsSharedImage.dll",
+      "bytes": 56632,
+      "sha256": "d393b303ee0c3d8702c88ce53f92875edc563d67b7432ec4d0ba8ee26fe7a9fc"
+    },
+    {
+      "path": "PySide6/Qt6LabsStyleKit.dll",
+      "bytes": 2906936,
+      "sha256": "0e84043df6fe88a410117d10042a8e1a7467453e655c1a32a8ebe143f02b3700"
+    },
+    {
+      "path": "PySide6/Qt6LabsStyleKitImpl.dll",
+      "bytes": 528184,
+      "sha256": "4b2fe264ad936a8044086a7f473c69e9b21b6b595345e47a528988273d2d8bfa"
+    },
+    {
+      "path": "PySide6/Qt6LabsSynchronizer.dll",
+      "bytes": 66360,
+      "sha256": "1504ab27b6fbbd36b301dc40832fb7ae75e1735d9c74339a988ed544bb4d51a8"
+    },
+    {
+      "path": "PySide6/Qt6LabsWavefrontMesh.dll",
+      "bytes": 60728,
+      "sha256": "b2efe29b4efa382fe548d51e3929bd636eb8cd64752d0dd7b1d9565bb72172a1"
+    },
+    {
+      "path": "PySide6/Qt6Lottie.dll",
+      "bytes": 465720,
+      "sha256": "afed59f985b2d1e052e0e2c9863cbfdfe2da596be1ec766c65b0e1344c4d2d1d"
+    },
+    {
+      "path": "PySide6/Qt6LottieVectorImageGenerator.dll",
+      "bytes": 183608,
+      "sha256": "5061ab7f00f4be095469ac350e12ff6e4372f23c5bc2809d84e686ba62fbff93"
+    },
+    {
+      "path": "PySide6/Qt6LottieVectorImageHelpers.dll",
+      "bytes": 38712,
+      "sha256": "39b9036f5ee784b88c4d157f67b694fdac3b69908c03daf80ac3013e4d998b5b"
+    },
+    {
+      "path": "PySide6/Qt6Network.dll",
+      "bytes": 1780536,
+      "sha256": "1c7c393b264ae78f4dee211656377a086c4be714bf768d3135f94f11c1d0be61"
+    },
+    {
+      "path": "PySide6/Qt6OpenGL.dll",
+      "bytes": 1989944,
+      "sha256": "788b743bfaca141ca83e28c161646d51de92a71adf7a86c653c36fdea5a9bf5b"
+    },
+    {
+      "path": "PySide6/Qt6OpenGLWidgets.dll",
+      "bytes": 65336,
+      "sha256": "18a96c26211d3487a895679d3ad72b79af3a0a18664c0def63cb519e749176fe"
+    },
+    {
+      "path": "PySide6/Qt6PrintSupport.dll",
+      "bytes": 406840,
+      "sha256": "990d93790aff279a2bb94bb569c5adfce2e0d0bff9baa80b6017bc48b9bac6e0"
+    },
+    {
+      "path": "PySide6/Qt6Qml.dll",
+      "bytes": 5390136,
+      "sha256": "0be9fc8ad3b7d2d19d0ed49a9026f02b78c4498ab2f53ca574d34a0740d7888a"
+    },
+    {
+      "path": "PySide6/Qt6QmlCompiler.dll",
+      "bytes": 2374456,
+      "sha256": "a6210151100a13d7f535912f13a92add812be7f3832e1a96b1971dc45fc8d8f0"
+    },
+    {
+      "path": "PySide6/Qt6QmlCore.dll",
+      "bytes": 130360,
+      "sha256": "760f89b7b15df5fbeaacb948673bf534fc7b436e34f7b0321eb36fcd4c10deb8"
+    },
+    {
+      "path": "PySide6/Qt6QmlDesignSupport.dll",
+      "bytes": 106808,
+      "sha256": "c0f2256cb4dca5f939fb1f7d96773f6ecf073ea848cd722817f533f8186e6cce"
+    },
+    {
+      "path": "PySide6/Qt6QmlLocalStorage.dll",
+      "bytes": 61240,
+      "sha256": "cd9e60bf7cd0c5689c196a3d5bf06351997879ac595c37bc66c9593addd805b8"
+    },
+    {
+      "path": "PySide6/Qt6QmlMeta.dll",
+      "bytes": 158520,
+      "sha256": "6edac38b27868e69c8ae15b08145688b02358426d5d652a0d2865ca4476fde0a"
+    },
+    {
+      "path": "PySide6/Qt6QmlModels.dll",
+      "bytes": 1021752,
+      "sha256": "78e79eee241326da0754e29f4b372dee9ff7b75f3484099504c4750ac1f519e6"
+    },
+    {
+      "path": "PySide6/Qt6QmlNetwork.dll",
+      "bytes": 126264,
+      "sha256": "40edb110f9ffeac2bff1c72d8ced70b3166d75ab8ea0862866ba84549773d735"
+    },
+    {
+      "path": "PySide6/Qt6QmlWorkerScript.dll",
+      "bytes": 80184,
+      "sha256": "475456ab8f1e9570f5f5f496b0941445a34fca4bbac0dd07ea84ee5ea15e7194"
+    },
+    {
+      "path": "PySide6/Qt6QmlXmlListModel.dll",
+      "bytes": 131384,
+      "sha256": "a126812306a202a31f2302fef28305ccdb2045214f881e9124d70ba42338e90c"
+    },
+    {
+      "path": "PySide6/Qt6Quick.dll",
+      "bytes": 6752568,
+      "sha256": "3c93688f36ad4e5c5c2fd73587f50ee94e1dfa4891805bbe5d6d0c031450faa2"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2.dll",
+      "bytes": 102712,
+      "sha256": "2c46aad18953e2fb56f9c4a9b8b5543aa5e434a990efe4d806c1a438d5b54dfc"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2Basic.dll",
+      "bytes": 2539832,
+      "sha256": "de37093349a035c4edd101e61d442545762865aa38927083c7eb1a66dcd14019"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2BasicStyleImpl.dll",
+      "bytes": 103736,
+      "sha256": "6210c49496e06cde7265aadef089b30c455ba6770cf644686d40f2330e8c2792"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2FluentWinUI3.dll",
+      "bytes": 3588920,
+      "sha256": "344761acfda0b43b1f4e3e9ed9a24520e29ef80c08b66b090b4d5fe797274077"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2FluentWinUI3StyleImpl.dll",
+      "bytes": 286008,
+      "sha256": "fcee038aa12ba72ad6a350ce6d66302f56dc8af9fb01b0b0e3ef24c52d0f2065"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2Fusion.dll",
+      "bytes": 2127160,
+      "sha256": "2347de80654e0c7d4191e72f0078cc762693409b89457ea5ad473a5224efd7cb"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2FusionStyleImpl.dll",
+      "bytes": 232248,
+      "sha256": "1b6fa189b54e31eb4e88aeab2924e158902b73670eeb20de589152a007f77067"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2Imagine.dll",
+      "bytes": 3520312,
+      "sha256": "c73ee11777af71c18f259933ef71f61b5b92693dfc2dde747c982a0d008f90b3"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2ImagineStyleImpl.dll",
+      "bytes": 88888,
+      "sha256": "a633f93fee1326a324304e72176c602e0d938719b6f96c6b2f163228d3a218dc"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2Impl.dll",
+      "bytes": 325944,
+      "sha256": "a3c291666b580e2396a4699bab0dd6f96d1aed4a4e6bbe806075374589b7c585"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2Material.dll",
+      "bytes": 2620216,
+      "sha256": "580f83013ad41ba2126b161ca6647f9d12a81491ab1416583d0dfcb3578fb23a"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2MaterialStyleImpl.dll",
+      "bytes": 390968,
+      "sha256": "6e64a85eea89064102c650442751b9ad089303708fd1964d21f2c817b4e158fb"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2Native.dll",
+      "bytes": 24888,
+      "sha256": "ea1c7f2d366bd207f08acd7847e8a88e04ca38932022d997768e41587c133a0b"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2Universal.dll",
+      "bytes": 2213688,
+      "sha256": "5a17b150dd48076e7d18cd177043c625d4a19ad52864f05f5cd499709f2026b5"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2UniversalStyleImpl.dll",
+      "bytes": 180536,
+      "sha256": "c6a87fa61d213a276f3c97c3a5a99ee340322c717822ffd9dda70eb01d0f84b4"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2Windows.dll",
+      "bytes": 956728,
+      "sha256": "a9bc37baddce01bf0c6f8549fa0212531714954748588a07bb2b55b69343c1af"
+    },
+    {
+      "path": "PySide6/Qt6QuickControls2WindowsStyleImpl.dll",
+      "bytes": 127800,
+      "sha256": "2cbb3ec7fd18a5c31c833fda1575eccc861ac21322774fe4c22c6cdb3c88d939"
+    },
+    {
+      "path": "PySide6/Qt6QuickDialogs2.dll",
+      "bytes": 156984,
+      "sha256": "d6bf5e5dc758c1367aaf62c1f4d42677db880d4db53ca3d7c9bb7daac155d0a9"
+    },
+    {
+      "path": "PySide6/Qt6QuickDialogs2QuickImpl.dll",
+      "bytes": 3370296,
+      "sha256": "21f7ea3b6083afa5b652165a599368a9ceec745d814a2d5f06b71b358cdab16d"
+    },
+    {
+      "path": "PySide6/Qt6QuickDialogs2Utils.dll",
+      "bytes": 47416,
+      "sha256": "8cf2e7400327ca0183bb87ad5dd14dbe5e67364f26638361b2936208c06fe876"
+    },
+    {
+      "path": "PySide6/Qt6QuickEffects.dll",
+      "bytes": 445752,
+      "sha256": "1ceaa8f6581cb8647144561fe3f36bd995eecf277ee727831f5cf475acc99e63"
+    },
+    {
+      "path": "PySide6/Qt6QuickLayouts.dll",
+      "bytes": 314168,
+      "sha256": "9abbab28f828bc21c0c8040faaa56379699546d16f658b7ec2f2085fad269967"
+    },
+    {
+      "path": "PySide6/Qt6QuickNativeStyle.dll",
+      "bytes": 1200440,
+      "sha256": "478012d40d1ef92f23813514e8dda2390006abc0e306613e17d6728325a6d039"
+    },
+    {
+      "path": "PySide6/Qt6QuickParticles.dll",
+      "bytes": 625976,
+      "sha256": "8c24c2c3b55de3244390ef3372ddb7a9e1788fdd0e02939cdb53fabfa3ab329f"
+    },
+    {
+      "path": "PySide6/Qt6QuickShapes.dll",
+      "bytes": 348472,
+      "sha256": "94a393bb2de0f2d9ea520751c196c63b8ddd18f868a86b7cdb8deb89b6d5cf1f"
+    },
+    {
+      "path": "PySide6/Qt6QuickShapesDesignHelpers.dll",
+      "bytes": 188216,
+      "sha256": "71b852256acec6c1a2f35efe29ef08d574c1ba32ff7418c992120c35737e4960"
+    },
+    {
+      "path": "PySide6/Qt6QuickTemplates2.dll",
+      "bytes": 2048824,
+      "sha256": "34a7eb6458b5992e667b63ef4c9557a9b994e217e9f2dda9c8ab09b1ec2072a2"
+    },
+    {
+      "path": "PySide6/Qt6QuickTest.dll",
+      "bytes": 322872,
+      "sha256": "4495196d0080993de743d8b6cc88857500bf1773047a07500ffd56c1eb6f089c"
+    },
+    {
+      "path": "PySide6/Qt6QuickTimeline.dll",
+      "bytes": 95032,
+      "sha256": "88092345621c98649f803cf9fd13dcdecf75393089818eb91f2f466576ee660f"
+    },
+    {
+      "path": "PySide6/Qt6QuickTimelineBlendTrees.dll",
+      "bytes": 79160,
+      "sha256": "5ccdcf37655273f7e9b0f358c712073b2be2c8b3379c95c305e0db422028b40c"
+    },
+    {
+      "path": "PySide6/Qt6QuickVectorImage.dll",
+      "bytes": 92472,
+      "sha256": "917a2da9014c3da590e0254468bfbc77ee8c2830dd440cbdf7abce55765fab0f"
+    },
+    {
+      "path": "PySide6/Qt6QuickVectorImageGenerator.dll",
+      "bytes": 323384,
+      "sha256": "c8eb0e4d616a58608ba97e0f7526f15edee492599d8c52b9a1391eb43aa5d98c"
+    },
+    {
+      "path": "PySide6/Qt6QuickVectorImageHelpers.dll",
+      "bytes": 186680,
+      "sha256": "568193dc6b772dbe27fe3fb67837e46b56abc067dd90cebc6d4607e4433889d5"
+    },
+    {
+      "path": "PySide6/Qt6QuickWidgets.dll",
+      "bytes": 133944,
+      "sha256": "cfa7207b667c7bb74da6ac28b1f437f90b6cad6bbb76ab35d13f11278168c1b4"
+    },
+    {
+      "path": "PySide6/Qt6Sql.dll",
+      "bytes": 315704,
+      "sha256": "af7a9aa744d4932b80ea41e37fc71fe2c5da0055f32b95621bfa768146e3c911"
+    },
+    {
+      "path": "PySide6/Qt6Svg.dll",
+      "bytes": 608056,
+      "sha256": "8f1de5b28aab1eedb415c751c81f9cfaa2804242868c0ceea5f3fdb4b2babca4"
+    },
+    {
+      "path": "PySide6/Qt6SvgWidgets.dll",
+      "bytes": 59192,
+      "sha256": "a358007c53185599445b41eb97256016c404041868bf0f7276b515a178568f5b"
+    },
+    {
+      "path": "PySide6/Qt6Test.dll",
+      "bytes": 383800,
+      "sha256": "794b3e98d8f30e5dc88f886a501bddf752066d411e5ac45c67a839ce6c32bdb4"
+    },
+    {
+      "path": "PySide6/Qt6UiTools.dll",
+      "bytes": 694584,
+      "sha256": "d51cebfdddd31e823be0b8b4df8ae0c9042852182e1f93b537f507460ef8a55c"
+    },
+    {
+      "path": "PySide6/Qt6Widgets.dll",
+      "bytes": 6520120,
+      "sha256": "2f62cbe2869fff4e20df7369c2786e1ec7ec290d5a63d1371b7f70cf06909c3f"
+    },
+    {
+      "path": "PySide6/Qt6Xml.dll",
+      "bytes": 158520,
+      "sha256": "6847f873b727dd5d328acbd30965940aabd47ba462d6237c55da8b84cc180131"
+    },
+    {
+      "path": "PySide6/QtConcurrent.pyd",
+      "bytes": 109880,
+      "sha256": "f8d7e6fdd9adf824d44e216bd6b09ace1f1505599e6f1f3801107c70561cccfe"
+    },
+    {
+      "path": "PySide6/QtCore.pyd",
+      "bytes": 3521336,
+      "sha256": "6486f6f0a2fec42fc8c652c0b76bb3ad0d44eaccad9c72e577116a075681eebb"
+    },
+    {
+      "path": "PySide6/QtDBus.pyd",
+      "bytes": 293688,
+      "sha256": "50f6623eb397b73814d8e38133e22c8dfa05a9aa099a1ee5eb049f87d834c265"
+    },
+    {
+      "path": "PySide6/QtDesigner.pyd",
+      "bytes": 502584,
+      "sha256": "8bef51b7cfacd512a2f847baec1f277a6dde8d8691e3f6f44ffc0645022b4c93"
+    },
+    {
+      "path": "PySide6/QtGui.pyd",
+      "bytes": 3936056,
+      "sha256": "9ac544d1bcf8a26c408c63090d05506f8382d5378ee3a204e29a3ac5449c5b2b"
+    },
+    {
+      "path": "PySide6/QtHelp.pyd",
+      "bytes": 298296,
+      "sha256": "2e9b68c17c805412fc863f1260133d34d4bdb9acfc62c4651bc0bce71df6ec25"
+    },
+    {
+      "path": "PySide6/QtLabsStyleKit.pyd",
+      "bytes": 124216,
+      "sha256": "9485268d3bdad63ccf293648a9f9362d3682057119a31f404eba7e9dfd8a76c9"
+    },
+    {
+      "path": "PySide6/QtNetwork.pyd",
+      "bytes": 1039672,
+      "sha256": "22bffdb2a431b5a986de255f7eb0fcd1fd7d9e85c53967978e2ab479b33a13c5"
+    },
+    {
+      "path": "PySide6/QtOpenGL.pyd",
+      "bytes": 8685880,
+      "sha256": "a4ac55aebb12b5a5730d6e168a9689afcad4a8b13158fa9d8010084cadd79fd7"
+    },
+    {
+      "path": "PySide6/QtOpenGLWidgets.pyd",
+      "bytes": 123704,
+      "sha256": "522ac19342b007af27051eb69ad9f2e57edc72d9bdc9dd9198c6cce9d47bca9e"
+    },
+    {
+      "path": "PySide6/QtPrintSupport.pyd",
+      "bytes": 281912,
+      "sha256": "d2d9804cb0c479f5f620610b596476bc3901c7bf6fb3756c122b795734a8503f"
+    },
+    {
+      "path": "PySide6/QtQml.pyd",
+      "bytes": 479544,
+      "sha256": "8d0a4a8392c4c08030819988608dfcd7f538fe9ee49c0a4bf7a3f386a009e424"
+    },
+    {
+      "path": "PySide6/QtQmlFeatures.pyd",
+      "bytes": 22328,
+      "sha256": "0c7c8888e1e63e588e683331915f5736b13028022d219ae38a91e8be9e15d79b"
+    },
+    {
+      "path": "PySide6/QtQuick.pyd",
+      "bytes": 783672,
+      "sha256": "902d7d015dfa6f49ae10da6bdcb7dc4b01ec471fe3099cb7fb322717db9d8d5e"
+    },
+    {
+      "path": "PySide6/QtQuickControls2.pyd",
+      "bytes": 94520,
+      "sha256": "ff497671bf46862c2339aa6c2308aa2fe1a574f6fa59084f62c99b08ff0004e4"
+    },
+    {
+      "path": "PySide6/QtQuickTest.pyd",
+      "bytes": 70456,
+      "sha256": "bccc4b90b3ac04d803b6df04e04b431e18356e9658e26cf185150a4d07229902"
+    },
+    {
+      "path": "PySide6/QtQuickWidgets.pyd",
+      "bytes": 135480,
+      "sha256": "1256acb6b2a19a1daea62df8f2c1e2300f0cad9d0387f2e8b90aa67e04a400e1"
+    },
+    {
+      "path": "PySide6/QtSql.pyd",
+      "bytes": 427832,
+      "sha256": "272c3a5577524e983de40ae155c2b8416c06ab00cb46bd929398e17c759c6862"
+    },
+    {
+      "path": "PySide6/QtSvg.pyd",
+      "bytes": 116536,
+      "sha256": "c9bdacf14ce30f4de75179f999ff20d7a8856126dbebd3a518a5e1c2916a3a6d"
+    },
+    {
+      "path": "PySide6/QtSvgWidgets.pyd",
+      "bytes": 143160,
+      "sha256": "501e0d4dd5f12da1a6d169acc8b22601d32fbc28e2501ce8d56a051d6d83350d"
+    },
+    {
+      "path": "PySide6/QtTest.pyd",
+      "bytes": 186168,
+      "sha256": "76a3b2c00414d8050c3cc97951b0ce64de8454ad0a2eb93342044524edc281f6"
+    },
+    {
+      "path": "PySide6/QtUiTools.pyd",
+      "bytes": 122680,
+      "sha256": "37e50f3ac11b6a71f856e798dc6dd0963f803afe48b1addd4247fcca9cfb5ad9"
+    },
+    {
+      "path": "PySide6/QtWidgets.pyd",
+      "bytes": 4911416,
+      "sha256": "a8e323e56a93c1a8a70981c36a409c0a2546e7a08da5be8ca4e03dfd27febc2a"
+    },
+    {
+      "path": "PySide6/QtXml.pyd",
+      "bytes": 210232,
+      "sha256": "36b6f8d282163911c7d8ceb36e22845602012fe905791e36ad8ae3283ecea77d"
+    },
+    {
+      "path": "PySide6/rcc.exe",
+      "bytes": 145208,
+      "sha256": "9d6c6c04a54c11c5d163effc7c35f4cfd8116d0f4f1f0e89d58482a287d1c1c9"
+    },
+    {
+      "path": "PySide6/svgtoqml.exe",
+      "bytes": 43832,
+      "sha256": "aea923bdd1f52bde61f51ba90c2a12d638e014b1c62f335e2e3dc1d30f179abb"
+    },
+    {
+      "path": "PySide6/uic.exe",
+      "bytes": 519992,
+      "sha256": "2bc6ae871a003567fcfd184e8e5cb66d64f3de897c6204e8d6b92a673fd229b6"
+    },
+    {
+      "path": "PySide6/vcamp140.dll",
+      "bytes": 449848,
+      "sha256": "96fe9a0cdec0e8a598824dd0906a963df208d8bb9da8c70d1d42ccd93f3d0407"
+    },
+    {
+      "path": "PySide6/vccorlib140.dll",
+      "bytes": 343864,
+      "sha256": "fc26d511ead8dc3a370ead6b0de08f1fd8081a56a1aa50d33742e8bed7f4908d"
+    },
+    {
+      "path": "PySide6/vcomp140.dll",
+      "bytes": 155448,
+      "sha256": "2fdb11b0c9524cdb1ac107d3c5d4f052ec1dce16a736ea423cfe28c1f07ea904"
+    },
+    {
+      "path": "PySide6/vcruntime140.dll",
+      "bytes": 116024,
+      "sha256": "a36e0cb185eb89533ed96d4568138f86a1315756a8b2644c5963a8ce23e32101"
+    },
+    {
+      "path": "PySide6/vcruntime140_1.dll",
+      "bytes": 41272,
+      "sha256": "302b1e160e858602490a55e32ae2e29ddfc0bec2a188e19550cb655cdaa58f9c"
+    },
+    {
+      "path": "shiboken6/concrt140.dll",
+      "bytes": 315704,
+      "sha256": "90316f96d0699e8a3ef4ec0f022e3934e5df3636dc87f12bd88faf369cc34cee"
+    },
+    {
+      "path": "shiboken6/msvcp140.dll",
+      "bytes": 549176,
+      "sha256": "1ba4d7c0a95d375da138a057a57593b33510ad5bda6c5e2686afd68faa5b4231"
+    },
+    {
+      "path": "shiboken6/msvcp140_1.dll",
+      "bytes": 27448,
+      "sha256": "eea79bc8561325f10ebf50564091ea48a893f9733aaa91962825d1e250992cc3"
+    },
+    {
+      "path": "shiboken6/msvcp140_2.dll",
+      "bytes": 271672,
+      "sha256": "aa3623b4bd2f038aab2e876d3721abca5eeb6425cee05cd6a7468ee315fae442"
+    },
+    {
+      "path": "shiboken6/msvcp140_codecvt_ids.dll",
+      "bytes": 23352,
+      "sha256": "c4dfcf831c626a4dd96a8eb96f8007228b7027e3dfb053a663e81bc595f1964b"
+    },
+    {
+      "path": "shiboken6/Shiboken.pyd",
+      "bytes": 33080,
+      "sha256": "8ccf415b2cefb5b6462504581ab1993fb41afe04e415931d8a72049f1c79b267"
+    },
+    {
+      "path": "shiboken6/shiboken6.abi3.dll",
+      "bytes": 399672,
+      "sha256": "07c318c02be5a3a9f1475f5a2d0cd438f4d4ea3288c28e2e10bc5ebbbec8de86"
+    },
+    {
+      "path": "shiboken6/vcamp140.dll",
+      "bytes": 449848,
+      "sha256": "598d6eb2f0546bcb26f4a4f350156c8d030d5c466cfc0bc0e38eb9c7d1a73460"
+    },
+    {
+      "path": "shiboken6/vccorlib140.dll",
+      "bytes": 343864,
+      "sha256": "a44a01e8046f3b05617d390156be661eff599038e2490ffd5f7e732720768d2a"
+    },
+    {
+      "path": "shiboken6/vcomp140.dll",
+      "bytes": 155448,
+      "sha256": "784e6051f4d4346c5b49aa88aede50b5e4fedda91885e9f0c18ca14f5260a94a"
+    },
+    {
+      "path": "shiboken6/vcruntime140.dll",
+      "bytes": 116024,
+      "sha256": "e7be9112ee9a5b9f44b44bff24cb761cca9b1ed7550b612f77b70edfcf5fdabf"
+    },
+    {
+      "path": "shiboken6/vcruntime140_1.dll",
+      "bytes": 41272,
+      "sha256": "f02cd4a862b85a9a3153d27e15e5a213f5df8e3d77004ed2e87b8a7e8873d97c"
+    }
+  ],
+  "ffmpeg_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 16.2.0 (Rev3, Built by MSYS2 project)\nconfiguration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\nlibavutil      61.  1.102 / 61.  1.102\nlibavcodec     63.  1.102 / 63.  1.102\nlibavformat    63.  1.102 / 63.  1.102\nlibavdevice    63.  1.102 / 63.  1.102\nlibavfilter    12.  1.102 / 12.  1.102\nlibswscale     10.  1.102 / 10.  1.102\nlibswresample   7.  1.102 /  7.  1.102\n\nExiting with exit code 0\n",
+  "ffmpeg_licence": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers\n  built with gcc 16.2.0 (Rev3, Built by MSYS2 project)\n  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\n  libavutil      61.  1.102 / 61.  1.102\n  libavcodec     63.  1.102 / 63.  1.102\n  libavformat    63.  1.102 / 63.  1.102\n  libavdevice    63.  1.102 / 63.  1.102\n  libavfilter    12.  1.102 / 12.  1.102\n  libswscale     10.  1.102 / 10.  1.102\n  libswresample   7.  1.102 /  7.  1.102\nffmpeg is free software; you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation; either version 3 of the License, or\n(at your option) any later version.\n\nffmpeg is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\nGNU General Public License for more details.\n\nYou should have received a copy of the GNU General Public License\nalong with ffmpeg.  If not, see <http://www.gnu.org/licenses/>.\n"
+}
